@@ -1,17 +1,18 @@
-RDC — ACTUALIZACIÓN DEL DASHBOARD (V7)
+RDC CONTROL ROOM · V7.1 CORREGIDA
 
-Contenido:
-- index.html: nueva versión del dashboard.
-- documentos/: documentos PDF originales para lectura en línea y descarga.
+CONTENIDO
+- index.html: dashboard principal.
+- Plan_Estrategico_Red_de_Disenadores_del_Cesar.pdf
+- Proyecto_Red_de_Disenadores_del_Cesar.pdf
+- Plan_de_Actividades_RDC.pdf
 
 PUBLICACIÓN EN GITHUB PAGES
-1. Abre el repositorio reddisenadoresdelcesar/rdcdisenoareandinavalledupar.
-2. En la pestaña Code, reemplaza el archivo index.html de la raíz por este index.html.
-3. Sube también la carpeta documentos con sus tres archivos PDF, conservando exactamente sus nombres.
-4. Confirma el commit en la rama main.
-5. Espera a que GitHub Pages termine el despliegue y recarga el sitio.
+Sube estos archivos directamente a la raíz del repositorio (no dentro de una carpeta).
+El dashboard referencia los PDF mediante rutas relativas desde esa raíz.
 
-IMPORTANTE SOBRE LOS DATOS
-- La aplicación sigue usando localStorage del navegador y conserva la misma clave de almacenamiento para migrar los datos de la versión anterior en el mismo navegador y dominio.
-- Los cambios de contenido se guardan localmente en el navegador; no se sincronizan automáticamente con otros miembros o dispositivos.
-- Antes de actualizar, se recomienda exportar un respaldo JSON desde Archivo y datos.
+CORRECCIONES DE ESTA VERSIÓN
+1. Rutas de los tres PDF ajustadas a los nombres y ubicación en la raíz del repositorio.
+2. Impresión de la presentación configurada en A4 horizontal, una diapositiva por página, sin usar 100vh ni saltos de página sobrantes.
+
+NOTA
+Conserva los nombres exactos de los archivos, incluidas mayúsculas, guiones y extensión .pdf.
